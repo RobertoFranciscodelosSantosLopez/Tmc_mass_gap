@@ -1,0 +1,1 @@
+H**2*L**2*kappa + lambda_H*(H**2 - v**2)**2 + lambda_L*(L**2 - L0**2)**2

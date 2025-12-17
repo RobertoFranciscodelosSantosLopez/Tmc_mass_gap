@@ -1,0 +1,1 @@
+Matrix([[2*(4*H**2*lambda_H + L**2*kappa + 2*lambda_H*(H**2 - v**2)), 4*H*L*kappa], [4*H*L*kappa, 2*(H**2*kappa + 4*L**2*lambda_L + 2*lambda_L*(L**2 - L0**2))]])
